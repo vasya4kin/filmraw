@@ -1,0 +1,17 @@
+filmraw/
+├── .github/
+│   └── workflows/
+│       └── build.yml          ← новый
+├── app/
+│   ├── build.gradle.kts       ← уже был (дополним ndkVersion)
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml          ← уже был
+│           ├── assets/luts/*.cube            ← уже были
+│           ├── cpp/CMakeLists.txt            ← уже был
+│           ├── cpp/raw_processor.cpp         ← уже был
+│           ├── java/com/example/filmraw/     ← уже были
+│           └── res/layout/activity_main.xml  ← уже был
+├── build.gradle.kts           ← новый (корневой)
+├── settings.gradle.kts        ← новый
+└── gradle.properties          ← новый
